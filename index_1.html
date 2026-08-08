@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Training">
+<meta name="theme-color" content="#1B1B1D">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACX0lEQVR4nO3dUUobURSA4aZ0Az6HbEH6FgSXHyi+lW7ELfgQKAX9IZ07zhju9z3PcYaT36shiIfj8fQNPvJ97wfg6xIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIH6ccqX+Xl+eGWy86X13Vn57TZtlc4OW6834dXjszOacttHwb/6fCC1+xv0SOzc9p420Mnx7Lv5uvUyOyctt/28pNjx9dpwvNjl217t0ISB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcpHX+VnZjf37/2vsRPt3jz6e9H8HJQRMHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIH6S4/sv8KH2fPwMlBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKTlcZwvr3c3e7922djQybHsrtepkdk5bb/t0R8r/3vXf68fmZ3Txtte4XeO2+/6/sqR2Tltue3D8Xi6/cmYincrJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcpDfMQ2ZcQ6LCsgAAAABJRU5ErkJggg==">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACX0lEQVR4nO3dUUobURSA4aZ0Az6HbEH6FgSXHyi+lW7ELfgQKAX9IZ07zhju9z3PcYaT36shiIfj8fQNPvJ97wfg6xIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIH6ccqX+Xl+eGWy86X13Vn57TZtlc4OW6834dXjszOacttHwb/6fCC1+xv0SOzc9p420Mnx7Lv5uvUyOyctt/28pNjx9dpwvNjl217t0ISB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcpHX+VnZjf37/2vsRPt3jz6e9H8HJQRMHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIH6S4/sv8KH2fPwMlBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKTlcZwvr3c3e7922djQybHsrtepkdk5bb/t0R8r/3vXf68fmZ3Txtte4XeO2+/6/sqR2Tltue3D8Xi6/cmYincrJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcpDfMQ2ZcQ6LCsgAAAABJRU5ErkJggg==">
+<title>12-Week Training Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#1B1B1D; --bg-2:#242427; --card:#2B2B2E; --steel:#3A3A3E;
+    --chalk:#EDEBE4; --chalk-dim:#9A968C; --orange:#E4572E; --green:#5C9C6D;
+    font-family:'Inter',sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--chalk);
+    padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);}
+  .wrap{max-width:920px;margin:0 auto;padding:28px 20px 60px;}
+  .masthead{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px;
+    border-bottom:3px solid var(--orange);padding-bottom:12px;margin-bottom:6px;}
+  .masthead h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:24px;margin:0;
+    text-transform:uppercase;letter-spacing:1px;}
+  .masthead .sub{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--chalk-dim);
+    text-transform:uppercase;letter-spacing:1px;}
+
+  .progwrap{margin:14px 0 20px;}
+  .progline{display:flex;justify-content:space-between;align-items:center;
+    font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--chalk-dim);margin-bottom:6px;}
+  .progline .streak{color:var(--orange);font-weight:500;}
+  .bar{height:8px;background:var(--bg-2);border-radius:4px;overflow:hidden;}
+  .bar-fill{height:100%;background:var(--green);transition:width .3s;}
+
+  .phase-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px;}
+  .phase-tab{background:var(--bg-2);border:1px solid var(--steel);border-radius:2px;
+    padding:12px;cursor:pointer;text-align:left;color:var(--chalk);}
+  .phase-tab.active{border-color:var(--orange);background:var(--card);}
+  .phase-tab .pname{font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;
+    text-transform:uppercase;letter-spacing:.5px;}
+  .phase-tab .pweeks{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--chalk-dim);margin-top:2px;}
+  .phase-tab .ppct{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--green);margin-top:6px;}
+  .phase-tab.current .pweeks::after{content:" — current";color:var(--orange);}
+
+  .blurb{font-size:13px;color:var(--chalk-dim);margin:0 0 16px;line-height:1.5;}
+
+  .week-tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap;}
+  .week-tab{background:var(--bg-2);border:1px solid var(--steel);border-radius:20px;
+    padding:6px 14px;cursor:pointer;color:var(--chalk-dim);font-family:'IBM Plex Mono',monospace;
+    font-size:11px;}
+  .week-tab.active{background:var(--orange);border-color:var(--orange);color:#fff;}
+  .week-tab.current:not(.active){border-color:var(--orange);color:var(--orange);}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;}
+  .card{background:var(--card);border:1px solid var(--steel);border-radius:2px;padding:16px;
+    display:flex;flex-direction:column;}
+  .card.today{border-color:var(--orange);}
+  .card.rest{opacity:.65;}
+  .card-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;}
+  .card-head h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;margin:0;
+    text-transform:uppercase;letter-spacing:.5px;}
+  .card-head .date{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--chalk-dim);
+    display:block;margin-top:2px;}
+  .plate{font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;
+    border:1.5px solid var(--orange);color:var(--orange);padding:2px 7px;border-radius:2px;white-space:nowrap;}
+  .plate.done{border-color:var(--green);color:var(--green);}
+
+  .block{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--steel);}
+  .block:last-of-type{border-bottom:none;}
+  .block.complete .subj{text-decoration:line-through;color:var(--chalk-dim);}
+  .chk{width:18px;height:18px;flex:0 0 18px;border-radius:3px;border:1.5px solid var(--chalk-dim);
+    cursor:pointer;background:transparent;display:flex;align-items:center;justify-content:center;
+    font-size:11px;color:transparent;}
+  .chk.checked{background:var(--green);border-color:var(--green);color:var(--card);}
+  .setsxreps{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--orange);width:56px;flex:0 0 56px;}
+  .meta{flex:1;min-width:0;}
+  .subj{font-size:12.5px;font-weight:500;display:block;}
+  .del{background:none;border:none;color:var(--chalk-dim);cursor:pointer;font-size:14px;
+    padding:2px 4px;line-height:1;opacity:.5;}
+  .del:hover{opacity:1;color:var(--orange);}
+
+  .empty{padding:8px 0;color:var(--chalk-dim);font-size:11.5px;}
+  .add-row{display:flex;gap:5px;margin-top:10px;flex-wrap:wrap;}
+  .add-row input{font-family:'Inter',sans-serif;font-size:11.5px;padding:5px 7px;
+    border:1px solid var(--steel);border-radius:2px;background:var(--bg-2);color:var(--chalk);}
+  .add-row input::placeholder{color:var(--chalk-dim);}
+  .add-row input.name{flex:1;min-width:70px;}
+  .add-row input.sr{width:52px;flex:0 0 52px;}
+  .add-row button{font-family:'Oswald',sans-serif;font-size:10.5px;font-weight:600;
+    padding:5px 9px;background:var(--orange);color:#fff;border:none;border-radius:2px;
+    cursor:pointer;text-transform:uppercase;}
+  .add-row button:hover{background:#c74a26;}
+  .add-note{font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--chalk-dim);margin-top:4px;}
+
+  .loading{text-align:center;color:var(--chalk-dim);font-size:13px;padding:40px 0;}
+
+  .install-tip{display:flex;align-items:center;justify-content:space-between;gap:10px;
+    background:var(--bg-2);border:1px solid var(--steel);border-radius:2px;
+    padding:10px 12px;margin-bottom:16px;font-size:12px;color:var(--chalk-dim);}
+  .install-tip strong{color:var(--chalk);font-weight:500;}
+  .install-tip button{background:none;border:none;color:var(--chalk-dim);font-size:16px;
+    cursor:pointer;padding:0 2px;line-height:1;}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <div class="loading">Loading your program…</div>
+</div>
+
+<script>
+const DAYS=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+const STORE_PREFIX='gym3mo:';
+const WEEKS_PER_PHASE=4;
+const TOTAL_WEEKS=12;
+
+const DEFAULT_PHASES=[
+  {
+    key:'p1', name:'Foundation', blurb:'Weeks 1–4. Build a base: full-body sessions, controlled tempo, lighter loads to lock in form.',
+    template:{
+      Monday:[{id:'p1m1',name:'Squat',sr:'3x10'},{id:'p1m2',name:'Bench press',sr:'3x10'},{id:'p1m3',name:'Plank',sr:'3x40s'}],
+      Tuesday:[],
+      Wednesday:[{id:'p1w1',name:'Deadlift',sr:'3x8'},{id:'p1w2',name:'Pull-ups',sr:'3xAMRAP'},{id:'p1w3',name:'Row machine',sr:'3x12'}],
+      Thursday:[],
+      Friday:[{id:'p1f1',name:'Overhead press',sr:'3x10'},{id:'p1f2',name:'Goblet squat',sr:'3x12'},{id:'p1f3',name:'Farmer carry',sr:'3x40m'}],
+      Saturday:[{id:'p1s1',name:'Easy run',sr:'1x25min'}],
+      Sunday:[]
+    }
+  },
+  {
+    key:'p2', name:'Build', blurb:'Weeks 5–8. Push/pull/legs split with added volume — the hypertrophy block.',
+    template:{
+      Monday:[{id:'p2m1',name:'Bench press',sr:'4x8'},{id:'p2m2',name:'Incline DB press',sr:'3x10'},{id:'p2m3',name:'Lateral raise',sr:'3x15'},{id:'p2m4',name:'Triceps pushdown',sr:'3x12'}],
+      Tuesday:[{id:'p2t1',name:'Deadlift',sr:'4x6'},{id:'p2t2',name:'Barbell row',sr:'4x8'},{id:'p2t3',name:'Lat pulldown',sr:'3x12'},{id:'p2t4',name:'Biceps curl',sr:'3x12'}],
+      Wednesday:[],
+      Thursday:[{id:'p2th1',name:'Squat',sr:'4x8'},{id:'p2th2',name:'Leg press',sr:'3x12'},{id:'p2th3',name:'Leg curl',sr:'3x12'},{id:'p2th4',name:'Calf raise',sr:'4x15'}],
+      Friday:[{id:'p2f1',name:'Overhead press',sr:'4x8'},{id:'p2f2',name:'Dips',sr:'3xAMRAP'},{id:'p2f3',name:'Cable fly',sr:'3x15'}],
+      Saturday:[{id:'p2sa1',name:'Pull-ups',sr:'4xAMRAP'},{id:'p2sa2',name:'Cable row',sr:'3x12'},{id:'p2sa3',name:'Face pull',sr:'3x15'}],
+      Sunday:[]
+    }
+  },
+  {
+    key:'p3', name:'Peak', blurb:'Weeks 9–12. Heavier loads, lower reps. Week 12 is a test week — go for new numbers.',
+    template:{
+      Monday:[{id:'p3m1',name:'Squat',sr:'5x5'},{id:'p3m2',name:'Bench press',sr:'5x5'}],
+      Tuesday:[],
+      Wednesday:[{id:'p3w1',name:'Deadlift',sr:'5x3'},{id:'p3w2',name:'Weighted pull-ups',sr:'4x6'}],
+      Thursday:[],
+      Friday:[{id:'p3f1',name:'Overhead press',sr:'5x5'},{id:'p3f2',name:'Front squat',sr:'4x6'}],
+      Saturday:[{id:'p3s1',name:'Sprint intervals',sr:'6x200m'}],
+      Sunday:[]
+    }
+  }
+];
+
+let phases=null;
+let programStart=null;
+let activePhase=0;
+let activeWeek=0;
+let completions={};
+
+function addDays(dateStr,n){
+  const d=new Date(dateStr+'T00:00:00');
+  d.setDate(d.getDate()+n);
+  return d.toISOString().slice(0,10);
+}
+function todayStr(){ return new Date().toISOString().slice(0,10); }
+function mostRecentMonday(dateStr){
+  const d=new Date(dateStr+'T00:00:00');
+  const dow=(d.getDay()+6)%7;
+  d.setDate(d.getDate()-dow);
+  return d.toISOString().slice(0,10);
+}
+function shortDate(dateStr){
+  const [y,m,d]=dateStr.split('-');
+  return m+'/'+d;
+}
+function dateForGlobalWeekDay(globalWeek,dayIdx){
+  return addDays(programStart, globalWeek*7+dayIdx);
+}
+function currentGlobalWeek(){
+  const diffDays=Math.round((new Date(todayStr())-new Date(programStart))/86400000);
+  const w=Math.floor(diffDays/7);
+  return Math.max(0,Math.min(TOTAL_WEEKS-1,w));
+}
+
+function lsGet(key){
+  try{
+    const v=localStorage.getItem(key);
+    return v===null?null:v;
+  }catch(e){ return null; }
+}
+function lsSet(key,value){
+  try{ localStorage.setItem(key,value); return true; }catch(e){ console.error('storage failed',e); return false; }
+}
+
+function loadAll(){
+  programStart=lsGet(STORE_PREFIX+'programStart');
+  if(!programStart){
+    programStart=mostRecentMonday(todayStr());
+    lsSet(STORE_PREFIX+'programStart', programStart);
+  }
+  const p=lsGet(STORE_PREFIX+'phases');
+  phases=p?JSON.parse(p):null;
+  if(!phases){
+    phases=DEFAULT_PHASES;
+    lsSet(STORE_PREFIX+'phases', JSON.stringify(phases));
+  }
+  const gw=currentGlobalWeek();
+  activePhase=Math.floor(gw/WEEKS_PER_PHASE);
+  activeWeek=gw%WEEKS_PER_PHASE;
+
+  completions={};
+  for(let gwi=0; gwi<TOTAL_WEEKS; gwi++){
+    for(let d=0; d<7; d++){
+      const date=dateForGlobalWeekDay(gwi,d);
+      const c=lsGet(STORE_PREFIX+'c:'+date);
+      completions[date]=c?JSON.parse(c):[];
+    }
+  }
+  render();
+}
+
+function savePhases(){
+  lsSet(STORE_PREFIX+'phases', JSON.stringify(phases));
+}
+function saveCompletions(date){
+  lsSet(STORE_PREFIX+'c:'+date, JSON.stringify(completions[date]||[]));
+}
+
+function templateForDay(phaseIdx,dayIdx){
+  return phases[phaseIdx].template[DAYS[dayIdx]]||[];
+}
+function dayPct(date,phaseIdx,dayIdx){
+  const t=templateForDay(phaseIdx,dayIdx);
+  if(t.length===0) return null;
+  const done=(completions[date]||[]).length;
+  return Math.round((done/t.length)*100);
+}
+function weekPct(phaseIdx,weekIdx){
+  const gw=phaseIdx*WEEKS_PER_PHASE+weekIdx;
+  let done=0,total=0;
+  for(let d=0; d<7; d++){
+    const t=templateForDay(phaseIdx,d);
+    total+=t.length;
+    const date=dateForGlobalWeekDay(gw,d);
+    done+=(completions[date]||[]).length;
+  }
+  return total?Math.round((done/total)*100):null;
+}
+function phasePct(phaseIdx){
+  let done=0,total=0;
+  for(let w=0; w<WEEKS_PER_PHASE; w++){
+    const gw=phaseIdx*WEEKS_PER_PHASE+w;
+    for(let d=0; d<7; d++){
+      const t=templateForDay(phaseIdx,d);
+      total+=t.length;
+      const date=dateForGlobalWeekDay(gw,d);
+      done+=(completions[date]||[]).length;
+    }
+  }
+  return total?Math.round((done/total)*100):0;
+}
+function overallPct(){
+  let done=0,total=0;
+  for(let p=0;p<3;p++){
+    for(let w=0; w<WEEKS_PER_PHASE; w++){
+      const gw=p*WEEKS_PER_PHASE+w;
+      for(let d=0; d<7; d++){
+        const t=templateForDay(p,d);
+        total+=t.length;
+        const date=dateForGlobalWeekDay(gw,d);
+        done+=(completions[date]||[]).length;
+      }
+    }
+  }
+  return total?Math.round((done/total)*100):0;
+}
+function computeStreak(){
+  let streak=0;
+  const today=todayStr();
+  let cursor=today;
+  const diffDays=Math.round((new Date(today)-new Date(programStart))/86400000);
+  if(diffDays<0) return 0;
+  for(let i=diffDays;i>=0;i--){
+    const date=addDays(programStart,i);
+    const gw=Math.floor(i/7);
+    const dayIdx=i%7;
+    const phaseIdx=Math.min(2,Math.floor(gw/WEEKS_PER_PHASE));
+    const t=templateForDay(phaseIdx,dayIdx);
+    if(t.length===0) continue;
+    const done=(completions[date]||[]).length;
+    if(done>=t.length && done>0) streak++;
+    else break;
+  }
+  return streak;
+}
+
+function toggleBlock(date,phaseIdx,dayIdx,id){
+  const set=new Set(completions[date]||[]);
+  if(set.has(id)) set.delete(id); else set.add(id);
+  completions[date]=Array.from(set);
+  saveCompletions(date);
+  render();
+}
+function deleteBlock(phaseIdx,dayName,id){
+  phases[phaseIdx].template[dayName]=(phases[phaseIdx].template[dayName]||[]).filter(b=>b.id!==id);
+  savePhases();
+  render();
+}
+function addBlock(phaseIdx,dayName,name,sr){
+  if(!name.trim()) return;
+  const id='x'+Date.now()+Math.floor(Math.random()*1000);
+  phases[phaseIdx].template[dayName]=phases[phaseIdx].template[dayName]||[];
+  phases[phaseIdx].template[dayName].push({id,name:name.trim(),sr:sr.trim()||'3x10'});
+  savePhases();
+  render();
+}
+
+function render(){
+  const app=document.getElementById('app');
+  const gwCurrent=currentGlobalWeek();
+  const streak=computeStreak();
+  const progStartShort=shortDate(programStart);
+  const progEndShort=shortDate(addDays(programStart,TOTAL_WEEKS*7-1));
+
+  const phaseTabsHtml=phases.map((ph,i)=>{
+    const isCurrentPhase=Math.floor(gwCurrent/WEEKS_PER_PHASE)===i;
+    return `<button class="phase-tab ${i===activePhase?'active':''} ${isCurrentPhase?'current':''}" data-phase="${i}">
+      <div class="pname">${escapeHtml(ph.name)}</div>
+      <div class="pweeks">Weeks ${i*WEEKS_PER_PHASE+1}–${i*WEEKS_PER_PHASE+WEEKS_PER_PHASE}</div>
+      <div class="ppct">${phasePct(i)}% complete</div>
+    </button>`;
+  }).join('');
+
+  const weekTabsHtml=Array.from({length:WEEKS_PER_PHASE}).map((_,w)=>{
+    const gw=activePhase*WEEKS_PER_PHASE+w;
+    const wp=weekPct(activePhase,w);
+    const isCur=gw===gwCurrent;
+    return `<button class="week-tab ${w===activeWeek?'active':''} ${isCur?'current':''}" data-week="${w}">
+      Week ${gw+1}${wp!==null?' · '+wp+'%':''}
+    </button>`;
+  }).join('');
+
+  const gwActive=activePhase*WEEKS_PER_PHASE+activeWeek;
+  const dayCards=DAYS.map((dayName,d)=>{
+    const date=dateForGlobalWeekDay(gwActive,d);
+    const t=templateForDay(activePhase,d);
+    const isRest=t.length===0;
+    const isToday=date===todayStr();
+    const dp=dayPct(date,activePhase,d);
+    return `<div class="card ${isToday?'today':''} ${isRest?'rest':''}">
+      <div class="card-head">
+        <div>
+          <h3>${dayName.slice(0,3)}</h3>
+          <span class="date">${shortDate(date)}</span>
+        </div>
+        <span class="plate ${dp===100?'done':''}">${dp===null?'rest':dp+'%'}</span>
+      </div>
+      ${t.length===0?`<div class="empty">Rest day.</div>`:
+        t.map(b=>{
+          const isDone=(completions[date]||[]).includes(b.id);
+          return `<div class="block ${isDone?'complete':''}">
+            <button class="chk ${isDone?'checked':''}" data-toggle="${date}|${d}|${b.id}">${isDone?'✓':''}</button>
+            <span class="setsxreps">${escapeHtml(b.sr)}</span>
+            <span class="meta"><span class="subj">${escapeHtml(b.name)}</span></span>
+            <button class="del" data-del="${dayName}|${b.id}" aria-label="Remove exercise">×</button>
+          </div>`;
+        }).join('')
+      }
+      <div class="add-row">
+        <input type="text" class="name" placeholder="Exercise" data-name-input="${dayName}">
+        <input type="text" class="sr" placeholder="3x10" data-sr-input="${dayName}">
+        <button data-add="${dayName}">Add</button>
+      </div>
+      <div class="add-note">applies every week in this phase</div>
+    </div>`;
+  }).join('');
+
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;
+  const hideTip = lsGet(STORE_PREFIX+'hideInstallTip')==='1';
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const installTipHtml = (isStandalone||hideTip) ? '' : `
+    <div class="install-tip">
+      <span>${isIOS
+        ? 'Tap <strong>Share</strong> then <strong>Add to Home Screen</strong> to install this as an app.'
+        : 'Open your browser menu and choose <strong>Add to Home screen</strong> to install this as an app.'}</span>
+      <button data-dismiss-tip aria-label="Dismiss">×</button>
+    </div>`;
+
+  app.innerHTML=`
+    ${installTipHtml}
+    <div class="masthead">
+      <h1>12-Week Training Program</h1>
+      <span class="sub">${progStartShort} – ${progEndShort}</span>
+    </div>
+    <div class="progwrap">
+      <div class="progline">
+        <span>Week ${gwCurrent+1} of ${TOTAL_WEEKS} · ${overallPct()}% of program complete</span>
+        <span class="streak">${streak>0?streak+'-day streak':'no streak yet'}</span>
+      </div>
+      <div class="bar"><div class="bar-fill" style="width:${overallPct()}%"></div></div>
+    </div>
+    <div class="phase-tabs">${phaseTabsHtml}</div>
+    <p class="blurb">${escapeHtml(phases[activePhase].blurb)}</p>
+    <div class="week-tabs">${weekTabsHtml}</div>
+    <div class="grid">${dayCards}</div>
+  `;
+
+  const dismissBtn=app.querySelector('[data-dismiss-tip]');
+  if(dismissBtn){ dismissBtn.addEventListener('click',()=>{ lsSet(STORE_PREFIX+'hideInstallTip','1'); render(); }); }
+
+  app.querySelectorAll('[data-phase]').forEach(el=>{
+    el.addEventListener('click',()=>{ activePhase=parseInt(el.getAttribute('data-phase'),10); activeWeek=0; render(); });
+  });
+  app.querySelectorAll('[data-week]').forEach(el=>{
+    el.addEventListener('click',()=>{ activeWeek=parseInt(el.getAttribute('data-week'),10); render(); });
+  });
+  app.querySelectorAll('[data-toggle]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const [date,dayIdx,id]=el.getAttribute('data-toggle').split('|');
+      toggleBlock(date,activePhase,parseInt(dayIdx,10),id);
+    });
+  });
+  app.querySelectorAll('[data-del]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const [dayName,id]=el.getAttribute('data-del').split('|');
+      deleteBlock(activePhase,dayName,id);
+    });
+  });
+  app.querySelectorAll('[data-add]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const dayName=el.getAttribute('data-add');
+      const nameInput=app.querySelector(`[data-name-input="${dayName}"]`);
+      const srInput=app.querySelector(`[data-sr-input="${dayName}"]`);
+      addBlock(activePhase,dayName,nameInput.value,srInput.value);
+    });
+  });
+}
+
+function escapeHtml(s){
+  const d=document.createElement('div');
+  d.textContent=s;
+  return d.innerHTML;
+}
+
+loadAll();
+</script>
+</body>
+</html>
